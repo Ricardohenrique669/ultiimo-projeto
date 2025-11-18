@@ -1,0 +1,52 @@
+(COMPLETO)
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SPA Acessível</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<a href="#app" class="skip-link">Pular para o conteúdo</a>
+
+<header>
+<nav aria-label="Menu principal">
+    
+    <span class="logo">Minha Organização</span>
+
+    
+    <div class="accessibility-controls">
+        <button onclick="toggleDarkMode()" class="btn-primary" aria-label="Alternar modo escuro">
+            🌓 Modo Escuro
+        </button>
+
+        <button onclick="toggleContrast()" class="btn-primary" aria-label="Ativar alto contraste">
+            ⬆️ Alto Contraste
+        </button>
+    </div>
+
+    
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+
+    <ul id="navMenu" role="menubar">
+        <li role="none"><a role="menuitem" href="#inicio" class="active">Início</a></li>
+        <li role="none"><a role="menuitem" href="#projetos">Projetos</a></li>
+        <li role="none"><a role="menuitem" href="#cadastro">Cadastro</a></li>
+    </ul>
+
+</nav>
+</header>
+
+
+<main id="app" tabindex="-1" aria-live="polite"></main>
+
+<footer>
+<p>© 2025 — Minha Organização</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
